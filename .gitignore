@@ -1,0 +1,27 @@
+# OS
+Thumbs.db
+Desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+.mypy_cache/
+.ruff_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# venv (keep requirements.txt)
+venv*/
+.venv*/
+env/
+!env/requirements.txt
+
+# VS Code (keep settings.json)
+.vscode/
+!.vscode/settings.json
+
+# build/data
+dist/
+build/
+data/
